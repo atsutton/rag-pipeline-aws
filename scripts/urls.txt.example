@@ -1,0 +1,12 @@
+# URLs to fetch and load into the RAG pipeline
+# One URL per line. Lines starting with # are ignored.
+#
+# Example:
+# https://www.verizon.com/support/fios-customer-agreement/
+# https://gfiber.com/legal/terms/residential/
+# https://www.att.com/legal/terms.HSIAAttTermsofService.html
+# https://www.xfinity.com/corporate/customers/policies/subscriberagreement
+# https://www.t-mobile.com/responsibility/legal/terms-and-conditions
+# https://www.spectrum.com/policies/residential-internet-services-agreement
+# https://www.quantumfiber.com/on/demandware.static/Sites-QFCC-Site/Sites-QFCC-Library/-/legal/internet-subscriber-agreement.pdf
+# https://frontier.com/documents/corporate/terms/general-terms-residential-may-2025.pdf
